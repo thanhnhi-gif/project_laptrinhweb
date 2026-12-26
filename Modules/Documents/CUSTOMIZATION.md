@@ -187,7 +187,7 @@ Mọi điểm phụ thuộc chưa có code từ thành viên khác hoặc module
 8. **Restore sau revoke:** Tài liệu bị `revoke` (thu hồi share/link) rồi `trash` → `restore` không tự cấp lại các share/quyền đã thu hồi.
 9. **Xóa khi còn ràng buộc:** Tài liệu đang có `retention_hold` hoặc tham chiếu từ phân hệ khác → `request_deletion` / `approve_and_purge` bị chặn `409`.
 10. **Module bị tắt:** Tắt `Documents` trong `system_modules` → mọi URL trực tiếp trả `404`, job nền dừng xử lý.
-=======
+---
 # Khai báo custom Documents
 
 > Tài liệu thiết kế Tuần 1 (G0) cho phần việc **Thành viên 1 – Quản lý cây thư mục và AI phân loại**, lập theo mẫu mục 4 của [CUSTOMIZATION_GUIDE.md](../../CUSTOMIZATION_GUIDE.md). **Không code nghiệp vụ chính trước khi Leader/chủ nghiệp vụ duyệt các mục chờ xác nhận G0.**
